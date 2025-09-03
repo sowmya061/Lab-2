@@ -1,0 +1,1 @@
+Add 10 sample Fashion-MNIST images here for testing (e.g., image_0.png, image_1.png, ...).
